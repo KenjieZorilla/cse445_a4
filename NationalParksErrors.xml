@@ -1,7 +1,7 @@
 <NationalPark xmlns="http://example.com/nationalparks" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
     xsi:schemaLocation="http://example.com/nationalparks NationalParks.xsd">
 
-    <!-- #1 Figure 1 -->
+    <!-- #1 Figure 1 Multiple Phone Numbers | Rating attribute included -->
     <NationalPark Rating="4.9">
         <Name>Grand Canyon</Name>
         <Phone>928-638-7496</Phone>
@@ -17,7 +17,7 @@
     </NationalPark>
 
 
-    <!-- Albuquerque #2 -->
+    <!-- Albuquerque #2 Multiple Phone Numbers | Rating attribute included -->
     <NationalPark Rating="4.8">
         <Name>Great Sand Dunes</Name>
         <Phone>719-378-6395</Phone>
@@ -31,7 +31,7 @@
         </Address>
     </NationalPark>
 
-    <!-- #3 -->
+    <!-- #3 Rating attribute included  -->
     <NationalPark Rating="4.7">
         <Name>Guadalupe Mountains</Name>
         <!-- #4 MISSING PHONE ELEMENT-->
@@ -44,7 +44,7 @@
         </Address>
     </NationalPark>
 
-    <!-- #4 -->
+    <!-- #4 Rating attribute included  -->
     <NationalPark Rating="4.8">
         <Name>Black Canyon of the Gunnison</Name>
         <Phone>970-641-2337</Phone>
@@ -57,7 +57,7 @@
         <!-- #4 ADDRESS ELEMENT HAS NO CLOSING TAG-->
     </NationalPark>
 
-    <!-- #5 -->
+    <!-- #5 Rating attribute included -->
     <NationalPark Rating="4.9">
         <Name>Badlands</Name>
         <Name>Goodlands</Name> <!-- #5 This National Park has TWO NAMES-->
@@ -71,7 +71,7 @@
         </Address>
     </NationalPark>
 
-    <!-- #6 -->
+    <!-- #6 Multiple Phone Numbers | Rating attribute included -->
     <NationalPark Rating="4.7">
         <Name>Biscayne</Name>
         <Phone>786-335-3620</Phone>
@@ -86,7 +86,7 @@
         </Address>
     </NationalPark>
 
-    <!-- #7 -->
+    <!-- #7 Multiple Phone Numbers -->
     <NationalPark>
         <Name>Canyonlands</Name>
         <Phone>435-719-2313</Phone>
@@ -101,7 +101,7 @@
         </Address>
     </NationalPark>
 
-    <!-- #8 -->
+    <!-- #8 Multiple Phone Numbers -->
     <NationalPark>
         <Name>Carlsbad Caverns</Name>
         <Phone>575-785-2232</Phone>
@@ -115,7 +115,7 @@
         </Address>
     </NationalPark>
 
-    <!-- #9 -->
+    <!-- #9 Multiple Phone Numbers -->
     <NationalPark>
         <Name>Channel Islands</Name>
         <Phone>805-658-5730</Phone>
