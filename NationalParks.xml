@@ -1,0 +1,157 @@
+<NationalParks xmlns="http://example.com/nationalparks" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://example.com/nationalparks NationalParks.xsd">
+
+    <!-- #1 Figure 1 -->
+    <NationalPark Rating="4.9">
+        <Name>Grand Canyon</Name>
+        <Phone>928-638-7496</Phone>
+        <Phone>888-297-2757</Phone>
+        <Phone>866-499-2574</Phone>
+        <Address NearestAirport="FlagStaff">
+            <Number>8</Number>
+            <Street>S Entrance Road</Street>
+            <City>Grand Canyon</City>
+            <State>AZ</State>
+            <Zip>86023</Zip>
+        </Address>
+    </NationalPark>
+
+
+    <!-- Albuquerque #2 -->
+    <NationalPark Rating="4.8">
+        <Name>Great Sand Dunes</Name>
+        <Phone>719-378-6395</Phone>
+        <Phone>719-378-6341</Phone>
+        <Address NearestAirport="Albuquerque">
+            <Number>11500</Number>
+            <Street>Highway 150</Street>
+            <City>Mosca</City>
+            <State>CO</State>
+            <Zip>81146</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- #3 -->
+    <NationalPark Rating="4.7">
+        <Name>Guadalupe Mountains</Name>
+        <Phone>915-828-3251</Phone>
+        <Address NearestAirport="Albuquerque">
+            <Number>400</Number>
+            <Street>Pine Canyon Drive</Street>
+            <City>Salt Flat</City>
+            <State>TX</State>
+            <Zip>79847</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- #4 -->
+    <NationalPark Rating="4.8">
+        <Name>Black Canyon of the Gunnison</Name>
+        <Phone>970-641-2337</Phone>
+        <Address NearestAirport="Grand Junction">
+            <Number>102</Number>
+            <Street>Elk Creek</Street>
+            <City>Gunnison</City>
+            <State>CO</State>
+            <Zip>81230</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- #5 -->
+    <NationalPark Rating="4.9">
+        <Name>Badlands</Name>
+        <Phone>605-433-5361</Phone>
+        <Address NearestAirport="Rapid City">
+            <Number>25216</Number>
+            <Street>Ben Reifel Road</Street>
+            <City>Interior</City>
+            <State>SD</State>
+            <Zip>57750</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- #6 -->
+    <NationalPark Rating="4.7">
+        <Name>Biscayne</Name>
+        <Phone>786-335-3620</Phone>
+        <Phone>786-335-3630</Phone> <!-- MIGHT NEED TO CHANGE BACK TO PERIODS-->
+        <Phone>786-335-3639</Phone>
+        <Address NearestAirport="Miami">
+            <Number>9700</Number>
+            <Street>SW 328th Street</Street>
+            <City>Homestead</City>
+            <State>FL</State>
+            <Zip>33033</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- #7 -->
+    <NationalPark>
+        <Name>Canyonlands</Name>
+        <Phone>435-719-2313</Phone>
+        <Phone>435-241-3110</Phone>
+        <Phone>435-241-1314</Phone>
+        <Address NearestAirport="Canyonlands">
+            <Number>2282</Number>
+            <Street>SW Resource Blvd</Street>
+            <City>Moab</City>
+            <State>UT</State>
+            <Zip>84532</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- #8 -->
+    <NationalPark>
+        <Name>Carlsbad Caverns</Name>
+        <Phone>575-785-2232</Phone>
+        <Phone>575-236-1374</Phone>
+        <Address NearestAirport="Lubbock Preston Smith">
+            <Number>3225</Number>
+            <Street>National Parks Highway</Street>
+            <City>Carlsbad</City>
+            <State>NM</State>
+            <Zip>88220</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- #9 -->
+    <NationalPark>
+        <Name>Channel Islands</Name>
+        <Phone>805-658-5730</Phone>
+        <Phone>805-658-5700</Phone>
+        <Address NearestAirport="Los Angeles">
+            <Number>1901</Number>
+            <Street>Spinnaker Drive</Street>
+            <City>Ventura</City>
+            <State>CA</State>
+            <Zip>93001</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- #10 -->
+    <NationalPark>
+        <Name>Congaree</Name>
+        <Phone>803-776-4396</Phone>
+        <Address NearestAirport="Columbia Metropolitan">
+            <Number>100</Number>
+            <Street>National Park Road</Street>
+            <City>Hopkins</City>
+            <State>SC</State>
+            <Zip>29061</Zip>
+        </Address>
+    </NationalPark>
+
+    <!-- #11 -->
+    <NationalPark>
+        <Name>Cuyahoga Valley</Name>
+        <Phone>330-657-2752</Phone>
+        <Address NearestAirport="Akron Fulton">
+            <Number>15610</Number>
+            <Street>Vaughn Road</Street>
+            <City>Brecksville</City>
+            <State>OH</State>
+            <Zip>44141</Zip>
+        </Address>
+    </NationalPark>
+
+</NationalParks>
